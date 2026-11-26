@@ -16,12 +16,13 @@ export default function Hero() {
         <b>{ram.name}</b> {h.lede}
       </p>
 
-      <div className="row">
+        <div className="row">
         <a className="btn btn-pale" href="#meet">Start the story ↓</a>
-        <a className="btn" href={`mailto:${ram.email}`}>Short on time? Email Ram</a>
-        <a className="btn" href={ram.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a className="btn" href={ram.resume} target="_blank" rel="noopener noreferrer">
+          Short on time? Get the resume ↓
+        </a>
+        <a className="btn" href={`mailto:${ram.email}`}>Email Ram</a>
       </div>
-
       <StatBar stats={h.stats} />
     </section>
   );

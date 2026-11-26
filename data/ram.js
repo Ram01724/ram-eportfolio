@@ -4,6 +4,7 @@ export const ram = {
   shortName: "Ram Leliza",
   initials: "rl",
   title: "UI/UX Designer, Front-End Developer, Aspiring AWS Cloud Engineer and AI Engineer",
+  resume: "/Ram_Leliza_Resume.pdf",
   email: "ramkellyjersenleliza@gmail.com",
   phone: "0970 727 9249",
   phoneHref: "+639707279249",

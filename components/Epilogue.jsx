@@ -26,10 +26,17 @@ export default function Epilogue() {
           <div className="k">Phone</div>
           <div className="v">{ram.phone} ↗</div>
         </a>
+
+        <a href={ram.resume} target="_blank" rel="noopener noreferrer">
+          <div className="k">Resume</div>
+          <div className="v">Download PDF ↗</div>
+        </a>
+
         <a href={ram.github} target="_blank" rel="noopener noreferrer">
           <div className="k">GitHub</div>
           <div className="v">{ram.githubLabel} ↗</div>
         </a>
+
         {ram.linkedin ? (
           <a href={ram.linkedin} target="_blank" rel="noopener noreferrer">
             <div className="k">LinkedIn</div>
@@ -41,10 +48,12 @@ export default function Epilogue() {
             <div className="v">Ilagay sa data/ram.js</div>
           </div>
         )}
+
         <a href={ram.liveProject} target="_blank" rel="noopener noreferrer">
           <div className="k">Live project</div>
           <div className="v">{ram.project.name} ↗</div>
         </a>
+
         <div className="cell">
           <div className="k">Based in</div>
           <div className="v">{ram.location}</div>
