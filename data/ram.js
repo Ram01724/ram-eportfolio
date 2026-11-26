@@ -20,7 +20,7 @@ export const ram = {
     kicker: "A short story for recruiters · 3 min read",
     headline: "Hi there. Let me introduce you to",
     headlineAccent: "Ram.",
-    lede: "is a UI/UX designer and front-end developer who designs a screen, plans the tables behind it, then spends the rest of the week trying to break it. A Mandaluyong City government department is running software he helped design, test and document. Grab a coffee and scroll. Also Aspiring as AWS Cloud Enginner and AI Engineer still learning and exploring the field of Ai and Cloud Computing",
+    lede: "is a UI/UX designer and front-end developer who designs a screen, plans the tables behind it, then spends the rest of the week trying to break it. A Mandaluyong City government department is running software he helped design, test and document. He is also working toward AWS cloud engineering and AI, and is learning both now. Grab a coffee and scroll.",
     stats: [
       { k: "Currently", v: "BSIT · JRU '27" },
       { k: "Based in", v: "Metro Manila, PH" },
